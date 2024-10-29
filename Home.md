@@ -1,4 +1,4 @@
-Epaper is a WordPress Theme. 
+SE Paper is a WordPress Theme. 
 
 
 https://thesis.priority.vision/
